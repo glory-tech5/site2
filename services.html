@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechWorld Academy | Services</title>
 
-   
-
     <style>
 
         /* ================= GLOBAL ================= */
@@ -37,54 +35,53 @@
 
         /* ================= NAVBAR ================= */
 
-       .navbar {
-    background: #0a1f44;
-    color: white;
-    padding: 18px 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+        .navbar {
+            background: #0a1f44;
+            color: white;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
 
-    position: sticky;
-    top: 0;
-    z-index: 999;
-}
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
 
-.logo-box{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
+        .logo-box{
+            display:flex;
+            align-items:center;
+            gap:12px;
+        }
 
-/* BIG LOGO */
-.logo {
-    width: 110px;
-    height: 105px;
-    object-fit: cover;
-    border-radius: 50%;
-}
+        .logo {
+            width: 110px;
+            height: 105px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
 
-.logo-text {
-    font-size: 26px;
-    font-weight: bold;
-    color: white;
-}
+        .logo-text {
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+        }
 
-.nav-list {
-    list-style: none;
-    display: flex;
-    gap: 25px;
-}
+        .nav-list {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
 
-.nav-link {
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
-}
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
 
-.nav-link:hover {
-    color: #00d9ff;
-}
+        .nav-link:hover {
+            color: #00d9ff;
+        }
 
         /* ================= HERO SECTION ================= */
 
@@ -266,20 +263,6 @@
             background: #f1f1f1;
         }
 
-        /* ================= MAP ================= */
-
-        .location{
-            padding: 100px 7%;
-        }
-
-        iframe{
-            width: 100%;
-            height: 450px;
-            border: none;
-            border-radius: 15px;
-            margin-top: 20px;
-        }
-
         /* ================= FOOTER ================= */
 
         footer{
@@ -311,7 +294,6 @@
 
             .hero-content h1{
                 font-size: 35px;
-                line-height: 1.2;
             }
 
             .hero-content p{
@@ -339,29 +321,27 @@
 
 <body>
 
-    <!-- ================= NAVBAR ================= -->
+    <!-- ================= NAVBAR (FIXED ONLY) ================= -->
 
     <nav class="navbar">
 
         <div class="logo-box">
-            <img src="../images/TRANSPARENT.png" class="logo">
-            
+            <img src="images/TRANSPARENT.png" class="logo">
         </div>
 
         <ul class="nav-list">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../About.html" class="nav-link">About</a></li>
-            <li><a href="services.html" class="nav-link active">Services</a></li>
-            <li><a href="../contact.html" class="nav-link">Contact</a></li>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="About.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
 
     </nav>
 
-    <!-- ================= HERO ================= -->
-
+    <!-- HERO -->
     <section class="hero">
 
-        <img src="../images/banner 3.jpg" alt="banner">
+        <img src="images/banner 3.jpg" alt="banner">
 
         <div class="hero-overlay">
 
@@ -381,85 +361,58 @@
 
     </section>
 
-    <!-- ================= ABOUT ================= -->
-
+    <!-- ABOUT -->
     <section class="about">
-
         <h2 class="section-title">About Our Services</h2>
 
         <p class="about-text">
             TechWorld Academy provides quality technology education designed
             to prepare students for careers in web development, software engineering,
             mobile app development, digital design, and modern computer skills.
-            Our programs focus on practical learning, innovation, and real projects.
         </p>
-
     </section>
 
-    <!-- ================= COURSES ================= -->
-
+    <!-- COURSES -->
     <section class="courses">
-
         <h2 class="section-title">Our Courses</h2>
 
         <div class="course-container">
 
-            <!-- CARD 1 -->
-
             <div class="course-card">
-
                 <h3>Beginner Level</h3>
-
                 <ul>
                     <li>Introduction to Computers</li>
                     <li>HTML & CSS Fundamentals</li>
                     <li>Microsoft Office Basics</li>
                 </ul>
-
                 <button>View Course</button>
-
             </div>
 
-            <!-- CARD 2 -->
-
             <div class="course-card">
-
                 <h3>Intermediate Level</h3>
-
                 <ul>
                     <li>JavaScript Programming</li>
                     <li>Responsive Web Design</li>
                     <li>Database Fundamentals</li>
                 </ul>
-
                 <button>View Course</button>
-
             </div>
 
-            <!-- CARD 3 -->
-
             <div class="course-card">
-
                 <h3>Advanced Level</h3>
-
                 <ul>
                     <li>Full Stack Development</li>
                     <li>Mobile App Development</li>
                     <li>UI/UX Design</li>
                 </ul>
-
                 <button>View Course</button>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- ================= SCHEDULE ================= -->
-
+    <!-- SCHEDULE -->
     <section class="schedule">
-
         <h2 class="section-title">Weekly Class Schedule</h2>
 
         <table class="servicesTable">
@@ -493,17 +446,12 @@
             </tr>
 
         </table>
-
     </section>
 
-    <!-- ================= FOOTER ================= -->
-
+    <!-- FOOTER -->
     <footer>
         © 2026 TechWorld Academy. All Rights Reserved.
     </footer>
 
-    <script src="../JS/Main.js"></script>
-
 </body>
-
 </html>
